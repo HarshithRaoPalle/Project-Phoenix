@@ -1,0 +1,12 @@
+# Logs
+*.log
+
+# Environment files
+.env
+
+# Dependency folders
+node_modules/
+
+# Build output
+dist/
+build/
